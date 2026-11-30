@@ -8,7 +8,7 @@ In dieser Übung baust du einen einfachen MCP Server, der Fibonacci-Zahlen berec
 ### Schritt 1: Ein Projekt anlegen
 
 ```bash
-python -m pip install uv
+curl -LsSf https://astral.sh/uv/install.sh | sh
 mkdir mcp
 cd mcp
 uv init
